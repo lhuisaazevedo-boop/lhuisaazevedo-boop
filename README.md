@@ -1,16 +1,19 @@
-## Hi there 👋
+# Olá, eu sou Lhuis! 👋
 
-<!--
-**lhuisaazevedo-boop/lhuisaazevedo-boop** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Desenvolvedor do projeto **Pure3XEngenie**.
 
-Here are some ideas to get you started:
+## 🚀 Projeto Principal
+- Pure3XEngenie
+- Engine escrita em C++
+- Build com CMake
+- Desenvolvimento no Termux (Android)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠 Tecnologias
+- C++
+- CMake
+- Git
+- GitHub
+- Linux
+
+## Objetivo
+Desenvolver do zero uma engine e tecnologias relacionadas ao ecossistema PlayStation 3, com foco em pesquisa, arquitetura e desenvolvimento próprio.
